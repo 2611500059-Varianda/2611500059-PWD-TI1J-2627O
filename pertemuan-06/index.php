@@ -80,7 +80,7 @@ switch ($programStudi) {
 	<main>
 		<section id="home">
 			<h2>Selamat Datang</h2>
-			<p>Halo, saya <strong><?php echo $namaMahasiswa= 'Varianda Adi Pranata' ; ?></strong>. Saya sedang mempelajari <strong><?php print "Pemrograman Web Dasar"  ; ?></strong> pada tahun akademik <?php echo $tahunAkademik= '2026/2027' ; ?>.</p>
+			<p>Halo, saya <strong><?php echo $namaMahasiswa; ?></strong>. Saya sedang mempelajari matakuliah <strong><?php print NAMA_MATA_KULIAH; ?></strong> pada tahun akademik <?php echo $tahunAkademik; ?>.</p>
 
 			<img src="img/foto-profil.jpg" alt="Foto profil Nama Mahasiswa" />
 		</section>
@@ -231,7 +231,7 @@ switch ($programStudi) {
 	</main>
 
 	<footer>
-		<p>&copy; <?= date("Y") ?> <?php echo $namaMahasiswa= "Varianda Adi Pranata" ; ?> [<?= $nim= "2611500059" ?>]</p>
+		<p>&copy; <?= date("Y") ?> <?php echo $namaMahasiswa; ?> [<?= $nim ?>]</p>
 	</footer>
 	<script src="script.js"></script>
 </body>
