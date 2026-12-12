@@ -6,7 +6,7 @@ $namaMahasiswa = "Varianda Adi Pranata";
 $programStudi = "TI";
 $tahunAkademik = "2026/2027";
 $semester = 1;
-$ipk = 0.00;
+$ipk = 3.75;
 $statusAktif = true;
 $catatanTambahan = null;
 
@@ -28,7 +28,7 @@ if ($semester < 3) {
 	$keteranganSemester = "Semester akhir";
 }
 
-$namaProdi = ($programStudi == "TI") ? "Teknik Informatika" : (($programStudi == "TI") ? "Teknik Informatika" : "Lainnya");
+$namaProdi = ($programStudi == "SI") ? "Sistem Informasi" : (($programStudi == "TI") ? "Teknik Informatika" : "Lainnya");
 
 // Bagian 4: Percabangan switch-case-default
 switch ($programStudi) {
@@ -80,7 +80,7 @@ switch ($programStudi) {
 	<main>
 		<section id="home">
 			<h2>Selamat Datang</h2>
-			<p>Halo, saya <strong><?php echo $ Varianda Adi Pranata; ?></strong>. Saya sedang mempelajari matakuliah <strong><?php print Pemrograman web dasar; ?></strong> pada tahun akademik <?php echo $2026-2027; ?>.</p>
+			<p>Halo, saya <strong><?php echo $namaMahasiswa= 'Varianda Adi Pranata' ; ?></strong>. Saya sedang mempelajari <strong><?php print "Pemrograman Web Dasar"  ; ?></strong> pada tahun akademik <?php echo $tahunAkademik= '2026/2027' ; ?>.</p>
 
 			<img src="img/foto-profil.jpg" alt="Foto profil Nama Mahasiswa" />
 		</section>
@@ -90,7 +90,7 @@ switch ($programStudi) {
 
 			<article>
 				<h3>Profil Singkat</h3>
-				<p>Program Studi: <?php echo $TeknikInformatika . " (" . $programStudi . ")"; ?></p>
+				<p>Program Studi: <?php echo $namaProdi . " (" . $programStudi . ")"; ?></p>
 				<p>Fokus program studi: <?php echo $fokusProgramStudi; ?></p>
 				<p>Status mahasiswa: <?php echo $statusAktif ? "Aktif" : "Tidak aktif"; ?></p>
 				<p>Semester: <?php echo $semester . " (" . $keteranganSemester . ")"; ?></p>
@@ -157,7 +157,7 @@ switch ($programStudi) {
 						type="text"
 						id="nama"
 						name="nama"
-						placeholder="Varianda Adi Pranata"
+						placeholder="Masukkan nama lengkap"
 						minlength="3"
 						maxlength="50"
 						required />
@@ -231,7 +231,7 @@ switch ($programStudi) {
 	</main>
 
 	<footer>
-		<p>&copy; <?= date("Y") ?> <?php echo $ Varianda Adi Pranata; ?> [<?= $2611500059 ?>]</p>
+		<p>&copy; <?= date("Y") ?> <?php echo $namaMahasiswa= "Varianda Adi Pranata" ; ?> [<?= $nim= "2611500059" ?>]</p>
 	</footer>
 	<script src="script.js"></script>
 </body>
