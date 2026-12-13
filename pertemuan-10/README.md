@@ -54,9 +54,9 @@ Integrasi PHP dengan MySQL belum dibahas pada pertemuan ini.
 - **Perintah SQL (DDL)**:
 
 ```sql
-CREATE DATABASE db_pwd_2622500019;
-USE db_pwd_2622500019;
-CREATE TABLE tbl_kontak_2622500019 (
+CREATE DATABASE db_pwd_2611500059;
+USE db_pwd_2611500059;
+CREATE TABLE tbl_kontak_2611500059 (
     id INT PRIMARY KEY AUTO_INCREMENT,
     nama VARCHAR(50),
     email VARCHAR(255),
@@ -83,9 +83,9 @@ CREATE TABLE tbl_kontak_2622500019 (
   Aplikasi P10 dapat diakses melalui `localhost`.
 - **phpMyAdmin**: Dibuka melalui `http://localhost/phpmyadmin/`. Login dengan Username `root` dan
   Password kosong berhasil, antarmuka pengelolaan MySQL tampil.
-- **Basis data dan tabel**: `db_pwd_2622500019` muncul pada daftar basis data. Tabel
-  `tbl_kontak_2622500019` berhasil dibuat dengan 9 kolom.
-- **Struktur tabel**: Tab Structure dan `DESCRIBE tbl_kontak_2622500019;` menunjukkan sembilan atribut
+- **Basis data dan tabel**: `db_pwd_2611500059` muncul pada daftar basis data. Tabel
+  `tbl_kontak_2611500059` berhasil dibuat dengan 9 kolom.
+- **Struktur tabel**: Tab Structure dan `DESCRIBE tbl_kontak_2611500059;` menunjukkan sembilan atribut
   sesuai rancangan. `id` bertipe int dengan Key PRI dan Extra auto_increment. Tipe dan panjang
   VARCHAR sesuai rancangan. Tidak ada ketidaksesuaian.
 - **Data awal (Browse)**: Insert menampilkan "1 row inserted". Browse menampilkan 2 baris dengan id 1
@@ -93,7 +93,7 @@ CREATE TABLE tbl_kontak_2622500019 (
   berubah.
 - **Kesesuaian data**: Nilai `semester`, `tanggal` (format tanggal), `jenis_pesan` (saran/pertanyaan),
   `minat` (HTML, CSS), dan `prodi` (TI) sesuai ketentuan formulir P9. Tidak ada perbaikan data.
-- **Berkas ekspor SQL**: `db_pwd_2622500019.sql` ada di `pertemuan-10\`. Saat dibuka di VS Code,
+- **Berkas ekspor SQL**: `db_pwd_2611500059.sql` ada di `pertemuan-10\`. Saat dibuka di VS Code,
   `CREATE TABLE` memuat sembilan kolom sesuai rancangan dan `INSERT INTO` memuat dua baris data yang
   cocok dengan tampilan Browse.
 - **Artefak P9**: Direktori `pertemuan-09` tidak diubah.
@@ -105,7 +105,7 @@ CREATE TABLE tbl_kontak_2622500019 (
 - `mengidentifikasi kebutuhan data formulir kontak P10`: Delapan data formulir teridentifikasi.
 - `menentukan data formulir yang akan disimpan ke basis data`: Delapan atribut dipilih, data profil tidak disimpan.
 - `menentukan representasi data pilihan minat`: Pilihan minat disimpan sebagai teks dipisah koma.
-- `menentukan nama basis data dan tabel P10`: `db_pwd_2622500019` dan `tbl_kontak_2622500019`.
+- `menentukan nama basis data dan tabel P10`: `db_pwd_2611500059` dan `tbl_kontak_2611500059`.
 - `merancang atribut dan tipe data tabel kontak`: Delapan atribut beserta tipe datanya ditetapkan.
 - `menentukan primary key dan auto increment tabel kontak`: `id` INT, PRIMARY KEY, AUTO_INCREMENT.
 - `memeriksa rancangan akhir struktur tabel kontak`: Sembilan atribut diperiksa dan sesuai.
@@ -114,5 +114,5 @@ CREATE TABLE tbl_kontak_2622500019 (
 - `memeriksa data awal pada tabel kontak`: Browse menampilkan dua baris dengan id otomatis.
 - `memeriksa dan memperbaiki data awal tabel kontak`: Data sesuai ketentuan, tidak perlu perbaikan.
 - `menentukan pengaturan ekspor basis data`: Export method Quick, format SQL.
-- `mengekspor basis data ke berkas SQL`: `db_pwd_2622500019.sql` disimpan di `pertemuan-10\`.
-- `memeriksa kelengkapan berkas ekspor SQL`: `CREATE TABLE` dan `INSERT INTO` lengkap dan cocok dengan Browse.
+- `mengekspor basis data ke berkas SQL`: `db_pwd_2611500059.sql` disimpan di `pertemuan-10\`.
+- `memeriksa kelengkapan berkas ekspor SQL`: `CREATE TABLE` dan `INSERT INTO` lengkap dan cocok dengan Browse.V
