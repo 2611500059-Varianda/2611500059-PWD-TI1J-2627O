@@ -489,7 +489,7 @@ switch ($programStudi) {
 	</main>
 
 	<footer>
-		<p>&copy; <?= date("Y") ?> <?php echo $; ?> [<?= $nim ?>]</p>
+		<p>&copy; <?= date("Y") ?> <?= $namaMahasiswa= "Varianda Adi Pranata" ?> | <?= $nim= "2611500059" ?></p>
 	</footer>
 	<script src="script.js"></script>
 </body>
